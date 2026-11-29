@@ -24,7 +24,7 @@
   {
     "datetime": "Sun, 11/29, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "NYG -5.5, O/U 41.5",
+    "odds": "NYG -5, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Giants",
@@ -46,7 +46,7 @@
   {
     "datetime": "Sun, 11/29, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "NYJ -5.5, O/U 40",
+    "odds": "NYJ -6, O/U 39.5",
     "tv": "",
     "awayTeam": {
       "name": "Jets",
@@ -90,7 +90,7 @@
   {
     "datetime": "Sun, 11/29, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "JAX -14, O/U 48.5",
+    "odds": "JAX -13.5, O/U 48.5",
     "tv": "",
     "awayTeam": {
       "name": "Titans",
