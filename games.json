@@ -46,7 +46,7 @@
   {
     "datetime": "Sun, 11/29, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "NYJ -5.5, O/U 40.5",
+    "odds": "NYJ -5.5, O/U 40",
     "tv": "",
     "awayTeam": {
       "name": "Jets",
@@ -200,7 +200,7 @@
   {
     "datetime": "Sun, 11/29, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "CLE -6, O/U 39",
+    "odds": "CLE -6, O/U 38.5",
     "tv": "",
     "awayTeam": {
       "name": "Raiders",
