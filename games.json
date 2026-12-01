@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Mon, 11/30, 7:15 PM CDT",
-    "status": "UPCOMING",
-    "odds": "TB -3.5, O/U 43.5",
+    "datetime": "Mon, 11/30 CDT",
+    "status": "LIVE",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Panthers",
       "mascot": "",
       "rank": "",
-      "record": "5-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/TSQWAt0RiCdyLwek5hQvCA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_CAR.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Buccaneers",
       "mascot": "",
       "rank": "",
-      "record": "3-7",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/3AhGrNvLeaQdjxdbTkruHg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/buccaneers.png.cf.webp"
     }
