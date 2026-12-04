@@ -1,27 +1,5 @@
 [
   {
-    "datetime": "Thu, 12/3, 7:15 PM CDT",
-    "status": "UPCOMING",
-    "odds": "KC -1.5, O/U 43.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Chiefs",
-      "mascot": "",
-      "rank": "",
-      "record": "8-3",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/5OD39iCD9jglu7jAm5bGRg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_KC.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Rams",
-      "mascot": "",
-      "rank": "",
-      "record": "7-4",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/nmMTytbmGAmFam2gChV7fQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260413/500px/Rams.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
     "odds": "DET -5.5, O/U 54.5",
@@ -68,7 +46,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CIN -7, O/U 41.5",
+    "odds": "CIN -7, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Bengals",
@@ -90,7 +68,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "WAS -4, O/U 44.5",
+    "odds": "WAS -3.5, O/U 43",
     "tv": "",
     "awayTeam": {
       "name": "Commanders",
@@ -156,7 +134,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "TB -6.5, O/U 40.5",
+    "odds": "TB -6.5, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Chargers",
@@ -244,7 +222,7 @@
   {
     "datetime": "Sun, 12/6, 3:25 PM CDT",
     "status": "LIVE",
-    "odds": "BUF -8.5, O/U 43.5",
+    "odds": "BUF -8.5, O/U 44",
     "tv": "",
     "awayTeam": {
       "name": "Bills",
@@ -266,7 +244,7 @@
   {
     "datetime": "Sun, 12/6, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -2.5, O/U 38.5",
+    "odds": "HOU -2.5, O/U 37.5",
     "tv": "",
     "awayTeam": {
       "name": "Texans",
@@ -305,6 +283,28 @@
       "record": "6-5",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/uCMG77IX_SooHsWcFU3Ceg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_SEA.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Thu, 12/3 CDT",
+    "status": "FINAL",
+    "odds": "KC +1.5, U 43.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Chiefs",
+      "mascot": "",
+      "rank": "",
+      "record": "9-3",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/5OD39iCD9jglu7jAm5bGRg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_KC.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Rams",
+      "mascot": "",
+      "rank": "",
+      "record": "7-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/nmMTytbmGAmFam2gChV7fQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260413/500px/Rams.png.cf.webp"
     }
   }
 ]
