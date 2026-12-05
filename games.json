@@ -2,7 +2,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "DET -5.5, O/U 54.5",
+    "odds": "DET -6.5, O/U 53.5",
     "tv": "",
     "awayTeam": {
       "name": "Lions",
@@ -24,7 +24,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CHI -3, O/U 44.5",
+    "odds": "CHI -3, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Jaguars",
@@ -46,7 +46,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CIN -7, O/U 42.5",
+    "odds": "CIN -7, O/U 40.5",
     "tv": "",
     "awayTeam": {
       "name": "Bengals",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "SF -7, O/U 46.5",
+    "odds": "SF -6.5, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "49ers",
@@ -134,7 +134,7 @@
   {
     "datetime": "Sun, 12/6, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "TB -6.5, O/U 41.5",
+    "odds": "TB -6, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Chargers",
@@ -156,7 +156,7 @@
   {
     "datetime": "Sun, 12/6, 3:05 PM CDT",
     "status": "UPCOMING",
-    "odds": "DEN -17, O/U 36.5",
+    "odds": "DEN -16.5, O/U 36.5",
     "tv": "",
     "awayTeam": {
       "name": "Dolphins",
@@ -178,7 +178,7 @@
   {
     "datetime": "Sun, 12/6, 3:05 PM CDT",
     "status": "UPCOMING",
-    "odds": "PHI -4.5, O/U 37.5",
+    "odds": "PHI -3.5, O/U 38",
     "tv": "",
     "awayTeam": {
       "name": "Eagles",
@@ -244,7 +244,7 @@
   {
     "datetime": "Sun, 12/6, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -2.5, O/U 37.5",
+    "odds": "HOU -2, O/U 37",
     "tv": "",
     "awayTeam": {
       "name": "Texans",
