@@ -1,168 +1,14 @@
 [
   {
-    "datetime": "Sun, 12/6, 12:00 PM CDT",
+    "datetime": "Sun, 12/6 CDT",
     "status": "UPCOMING",
-    "odds": "DET -6.5, O/U 53.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Lions",
-      "mascot": "",
-      "rank": "",
-      "record": "8-3",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/5m3Lc5ZKwGsx.fXZ3hHJdQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_DET.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Falcons",
-      "mascot": "",
-      "rank": "",
-      "record": "3-8",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/jC92x49ZEDRJ4_RvalyiKw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_ATL.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sun, 12/6, 12:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "CHI -3, O/U 42.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Jaguars",
-      "mascot": "",
-      "rank": "",
-      "record": "8-3",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/kHCRaP_q0PnpoWoedSz_PQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_JAX.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Bears",
-      "mascot": "",
-      "rank": "",
-      "record": "9-2",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/.P3g76UgZZugvDUliOkNUw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230905/500px/bears_new.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sun, 12/6, 12:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "CIN -7, O/U 40",
-    "tv": "",
-    "awayTeam": {
-      "name": "Bengals",
-      "mascot": "",
-      "rank": "",
-      "record": "8-3",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/jzuzlBzi9p.roWSj9nB.Zg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_CIN.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Browns",
-      "mascot": "",
-      "rank": "",
-      "record": "6-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/l19PoMSFqBpp8VsrUvMaGw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/Browns2025.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sun, 12/6, 12:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "WAS -3.5, O/U 42.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Commanders",
-      "mascot": "",
-      "rank": "",
-      "record": "5-5-1",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/MToqqPCARnkDGbb8iVMESg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20220202/500x500/washington.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Titans",
-      "mascot": "",
-      "rank": "",
-      "record": "1-10",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/Y5nCJUGBO44syycHqpA84g--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260413/500px/Titans2026.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sun, 12/6, 12:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "GB -5.5, O/U 43.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Packers",
-      "mascot": "",
-      "rank": "",
-      "record": "6-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/U3VlBXY9ijlbZ8KWLKHMzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_GB.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Saints",
-      "mascot": "",
-      "rank": "",
-      "record": "3-8",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/gsJbYQm7ziD8SU6t3iOicA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/Saints_dbg_500.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sun, 12/6, 12:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "SF -7.5, O/U 47.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "49ers",
-      "mascot": "",
-      "rank": "",
-      "record": "10-1",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/LF5LzOludA6Uc7nIGTg1Yg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_SF.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Giants",
-      "mascot": "",
-      "rank": "",
-      "record": "7-3-1",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/6sTwCtSNlM_TNIjC41uFRQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/NYG-2025dbg.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sun, 12/6, 12:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "TB -6, O/U 41.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Chargers",
-      "mascot": "",
-      "rank": "",
-      "record": "1-10",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/JP83BPz0bBa81h1pSnRD2g--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/chargers.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Buccaneers",
-      "mascot": "",
-      "rank": "",
-      "record": "3-8",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/3AhGrNvLeaQdjxdbTkruHg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/buccaneers.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sun, 12/6, 3:05 PM CDT",
-    "status": "UPCOMING",
-    "odds": "DEN -17, O/U 36.5",
+    "odds": "FOX",
     "tv": "",
     "awayTeam": {
       "name": "Dolphins",
       "mascot": "",
       "rank": "",
-      "record": "1-10",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/_VcXvj1tXQQzZ9VsAnTivQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_MIA.png.cf.webp"
     },
@@ -170,21 +16,21 @@
       "name": "Broncos",
       "mascot": "",
       "rank": "",
-      "record": "8-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/rOwSYRtSKvInIP2LJMcIWA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_DEN.png.cf.webp"
     }
   },
   {
-    "datetime": "Sun, 12/6, 3:05 PM CDT",
+    "datetime": "Sun, 12/6 CDT",
     "status": "UPCOMING",
-    "odds": "PHI -3.5, O/U 38",
+    "odds": "FOX",
     "tv": "",
     "awayTeam": {
       "name": "Eagles",
       "mascot": "",
       "rank": "",
-      "record": "4-7",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/oEdFw3MpYaEzR3jrtXt5Pg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_PHI.png.cf.webp"
     },
@@ -192,7 +38,7 @@
       "name": "Cardinals",
       "mascot": "",
       "rank": "",
-      "record": "3-9",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/Z3OwLYkauWGVlXFReACMSg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20230503/500x500/ari.png.cf.webp"
     }
@@ -200,7 +46,7 @@
   {
     "datetime": "Sun, 12/6, 3:25 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIN -7, O/U 44.5",
+    "odds": "MIN -6.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Panthers",
@@ -222,7 +68,7 @@
   {
     "datetime": "Sun, 12/6, 3:25 PM CDT",
     "status": "LIVE",
-    "odds": "BUF -8.5, O/U 44",
+    "odds": "BUF -8.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Bills",
@@ -244,7 +90,7 @@
   {
     "datetime": "Sun, 12/6, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -2.5, O/U 36.5",
+    "odds": "HOU -2, O/U 36.5",
     "tv": "",
     "awayTeam": {
       "name": "Texans",
@@ -264,9 +110,163 @@
     }
   },
   {
+    "datetime": "Sun, 12/6 CDT",
+    "status": "FINAL",
+    "odds": "CHI -3, U 42.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Jaguars",
+      "mascot": "",
+      "rank": "",
+      "record": "8-4",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/kHCRaP_q0PnpoWoedSz_PQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_JAX.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Bears",
+      "mascot": "",
+      "rank": "",
+      "record": "10-2",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/.P3g76UgZZugvDUliOkNUw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230905/500px/bears_new.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sun, 12/6 CDT",
+    "status": "FINAL",
+    "odds": "CLE +7, U 39.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Bengals",
+      "mascot": "",
+      "rank": "",
+      "record": "8-4",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/jzuzlBzi9p.roWSj9nB.Zg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_CIN.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Browns",
+      "mascot": "",
+      "rank": "",
+      "record": "7-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/l19PoMSFqBpp8VsrUvMaGw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/Browns2025.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sun, 12/6 CDT",
+    "status": "FINAL",
+    "odds": "GB -6.5, O 45.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Packers",
+      "mascot": "",
+      "rank": "",
+      "record": "7-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/U3VlBXY9ijlbZ8KWLKHMzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_GB.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Saints",
+      "mascot": "",
+      "rank": "",
+      "record": "3-9",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/gsJbYQm7ziD8SU6t3iOicA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/Saints_dbg_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sun, 12/6 CDT",
+    "status": "FINAL",
+    "odds": "DET -6.5, U 54.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Lions",
+      "mascot": "",
+      "rank": "",
+      "record": "9-3",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/5m3Lc5ZKwGsx.fXZ3hHJdQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_DET.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Falcons",
+      "mascot": "",
+      "rank": "",
+      "record": "3-9",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/jC92x49ZEDRJ4_RvalyiKw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_ATL.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sun, 12/6 CDT",
+    "status": "FINAL",
+    "odds": "TEN +3.5, O 41.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Commanders",
+      "mascot": "",
+      "rank": "",
+      "record": "5-6-1",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/MToqqPCARnkDGbb8iVMESg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20220202/500x500/washington.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Titans",
+      "mascot": "",
+      "rank": "",
+      "record": "2-10",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/Y5nCJUGBO44syycHqpA84g--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260413/500px/Titans2026.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sun, 12/6 CDT",
+    "status": "FINAL",
+    "odds": "SF -7, O 47.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "49ers",
+      "mascot": "",
+      "rank": "",
+      "record": "11-1",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/LF5LzOludA6Uc7nIGTg1Yg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_SF.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Giants",
+      "mascot": "",
+      "rank": "",
+      "record": "7-4-1",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/6sTwCtSNlM_TNIjC41uFRQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/NYG-2025dbg.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sun, 12/6 CDT",
+    "status": "FINAL",
+    "odds": "TB -6, U 41.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Chargers",
+      "mascot": "",
+      "rank": "",
+      "record": "1-11",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/JP83BPz0bBa81h1pSnRD2g--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/chargers.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Buccaneers",
+      "mascot": "",
+      "rank": "",
+      "record": "4-8",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/3AhGrNvLeaQdjxdbTkruHg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/buccaneers.png.cf.webp"
+    }
+  },
+  {
     "datetime": "Mon, 12/7, 7:15 PM CDT",
     "status": "UPCOMING",
-    "odds": "SEA -7, O/U 51.5",
+    "odds": "SEA -6.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Cowboys",
