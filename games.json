@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Mon, 12/7, 7:15 PM CDT",
+    "datetime": "",
     "status": "UPCOMING",
-    "odds": "SEA -6.5, O/U 51.5",
+    "odds": "ABC/ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Cowboys",
       "mascot": "",
       "rank": "",
-      "record": "5-7",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/f7dXxR_zNV1nfb6ws9WjOQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_DAL.png.cf.webp"
     },
@@ -16,13 +16,13 @@
       "name": "Seahawks",
       "mascot": "",
       "rank": "",
-      "record": "6-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/uCMG77IX_SooHsWcFU3Ceg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_SEA.png.cf.webp"
     }
   },
   {
-    "datetime": "Thu, 12/3 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "KC +1.5, U 43.5",
     "tv": "",
@@ -44,7 +44,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "DET -6.5, U 54.5",
     "tv": "",
@@ -66,7 +66,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "CHI -3, U 42.5",
     "tv": "",
@@ -88,7 +88,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "CLE +7, U 39.5",
     "tv": "",
@@ -110,7 +110,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "TEN +3.5, O 41.5",
     "tv": "",
@@ -132,7 +132,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "GB -6.5, O 45.5",
     "tv": "",
@@ -154,7 +154,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "SF -7, O 47.5",
     "tv": "",
@@ -176,7 +176,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "TB -6, U 41.5",
     "tv": "",
@@ -198,7 +198,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "DEN -17, O 37",
     "tv": "",
@@ -220,7 +220,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "ARI +4, O 38.5",
     "tv": "",
@@ -242,7 +242,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "MIN -6.5, O 45.5",
     "tv": "",
@@ -264,7 +264,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "NE +8.5, O 44.5",
     "tv": "",
@@ -286,7 +286,7 @@
     }
   },
   {
-    "datetime": "Sun, 12/6 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "PIT +2, U 36.5",
     "tv": "",
