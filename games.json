@@ -1,27 +1,5 @@
 [
   {
-    "datetime": "Thu, 12/10 CDT",
-    "status": "LIVE",
-    "odds": "Prime Video",
-    "tv": "",
-    "awayTeam": {
-      "name": "Vikings",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/8M1jfDpOUJZh6C9ruuP_wQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_MIN.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Patriots",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/tuAcWc.LD5rRhLAu7Fpf5w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_NE.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
     "odds": "KC -2.5, O/U 47.5",
@@ -112,7 +90,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "DEN -3, O/U 42.5",
+    "odds": "DEN -2.5, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Broncos",
@@ -156,7 +134,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -3, O/U 44.5",
+    "odds": "HOU -3, O/U 45",
     "tv": "",
     "awayTeam": {
       "name": "Texans",
@@ -222,7 +200,7 @@
   {
     "datetime": "Sun, 12/13, 3:05 PM CDT",
     "status": "UPCOMING",
-    "odds": "LV -2.5, O/U 43.5",
+    "odds": "LV -3, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Chargers",
@@ -266,7 +244,7 @@
   {
     "datetime": "Sun, 12/13, 3:25 PM CDT",
     "status": "UPCOMING",
-    "odds": "SEA -8, O/U 40",
+    "odds": "SEA -9, O/U 39.5",
     "tv": "",
     "awayTeam": {
       "name": "Giants",
@@ -327,6 +305,28 @@
       "record": "8-4",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/kHCRaP_q0PnpoWoedSz_PQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_JAX.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Thu, 12/10 CDT",
+    "status": "FINAL",
+    "odds": "NE +4.5, U 39.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Vikings",
+      "mascot": "",
+      "rank": "",
+      "record": "10-3",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/8M1jfDpOUJZh6C9ruuP_wQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_MIN.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Patriots",
+      "mascot": "",
+      "rank": "",
+      "record": "7-6",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/tuAcWc.LD5rRhLAu7Fpf5w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_NE.png.cf.webp"
     }
   }
 ]
