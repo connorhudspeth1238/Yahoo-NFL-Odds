@@ -2,7 +2,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "KC -2.5, O/U 48.5",
+    "odds": "KC -2.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Chiefs",
@@ -24,7 +24,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CLE -3.5, O/U 36",
+    "odds": "CLE -3.5, O/U 37",
     "tv": "",
     "awayTeam": {
       "name": "Falcons",
@@ -68,7 +68,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CHI -16.5, O/U 40",
+    "odds": "CHI -16.5, O/U 39.5",
     "tv": "",
     "awayTeam": {
       "name": "Bears",
@@ -90,7 +90,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "DEN -3, O/U 42.5",
+    "odds": "DEN -3, O/U 43",
     "tv": "",
     "awayTeam": {
       "name": "Broncos",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "PHI -2.5, O/U 42.5",
+    "odds": "PHI -2.5, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Colts",
@@ -134,7 +134,7 @@
   {
     "datetime": "Sun, 12/13, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -3.0, O/U 45.5",
+    "odds": "HOU -3, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Texans",
@@ -266,7 +266,7 @@
   {
     "datetime": "Sun, 12/13, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "BUF -2.5, O/U 50.5",
+    "odds": "BUF -2.5, O/U 51",
     "tv": "",
     "awayTeam": {
       "name": "Bills",
