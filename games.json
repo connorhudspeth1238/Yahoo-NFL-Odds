@@ -46,7 +46,7 @@
   {
     "datetime": "Sat, 12/19, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "BUF -2.5, O/U 56.5",
+    "odds": "BUF -3, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "Bears",
@@ -90,7 +90,7 @@
   {
     "datetime": "Sun, 12/20, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "TEN -1.5, O/U 47.5",
+    "odds": "IND -1, O/U 47.5",
     "tv": "",
     "awayTeam": {
       "name": "Colts",
@@ -134,7 +134,7 @@
   {
     "datetime": "Sun, 12/20, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "PIT -2.5, O/U 38.5",
+    "odds": "PIT -2.5, O/U 39.5",
     "tv": "",
     "awayTeam": {
       "name": "Ravens",
@@ -222,7 +222,7 @@
   {
     "datetime": "Sun, 12/20, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -3.5, O/U 42.5",
+    "odds": "HOU -3, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Jaguars",
@@ -266,7 +266,7 @@
   {
     "datetime": "Sun, 12/20, 3:25 PM CDT",
     "status": "UPCOMING",
-    "odds": "DEN -6.5, O/U 44.5",
+    "odds": "DEN -6.5, O/U 45",
     "tv": "",
     "awayTeam": {
       "name": "Broncos",
@@ -310,7 +310,7 @@
   {
     "datetime": "Sun, 12/20, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIN -4.5, O/U 45.5",
+    "odds": "MIN -4.5, O/U 45",
     "tv": "",
     "awayTeam": {
       "name": "Lions",
@@ -332,7 +332,7 @@
   {
     "datetime": "Mon, 12/21, 7:15 PM CDT",
     "status": "LIVE",
-    "odds": "KC -10.5, O/U 38.5",
+    "odds": "KC -10.5, O/U 37.5",
     "tv": "",
     "awayTeam": {
       "name": "Patriots",
