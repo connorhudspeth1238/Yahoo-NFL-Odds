@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Thu, 12/17, 7:15 PM CDT",
+    "datetime": "Thu, 12/17 CDT",
     "status": "UPCOMING",
-    "odds": "SF -10, O/U 50.5",
+    "odds": "Prime Video",
     "tv": "",
     "awayTeam": {
       "name": "49ers",
       "mascot": "",
       "rank": "",
-      "record": "12-1",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/LF5LzOludA6Uc7nIGTg1Yg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_SF.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Chargers",
       "mascot": "",
       "rank": "",
-      "record": "2-11",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/JP83BPz0bBa81h1pSnRD2g--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/chargers.png.cf.webp"
     }
@@ -112,7 +112,7 @@
   {
     "datetime": "Sun, 12/20, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "NYG -3, O/U 41.5",
+    "odds": "NYG -3.0, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Browns",
@@ -222,7 +222,7 @@
   {
     "datetime": "Sun, 12/20, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -3.5, O/U 41.5",
+    "odds": "HOU -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Jaguars",
