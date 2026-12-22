@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Mon, 12/21, 7:15 PM CDT",
+    "datetime": "Mon, 12/21 CDT",
     "status": "LIVE",
-    "odds": "KC -10.5, O/U 36.5",
+    "odds": "ABC/ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Patriots",
       "mascot": "",
       "rank": "",
-      "record": "7-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/tuAcWc.LD5rRhLAu7Fpf5w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_NE.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Chiefs",
       "mascot": "",
       "rank": "",
-      "record": "9-4",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/5OD39iCD9jglu7jAm5bGRg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_KC.png.cf.webp"
     }
