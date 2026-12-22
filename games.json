@@ -1,27 +1,5 @@
 [
   {
-    "datetime": "Mon, 12/21 CDT",
-    "status": "LIVE",
-    "odds": "ABC/ESPN",
-    "tv": "",
-    "awayTeam": {
-      "name": "Patriots",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/tuAcWc.LD5rRhLAu7Fpf5w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_NE.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Chiefs",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/5OD39iCD9jglu7jAm5bGRg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_KC.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Thu, 12/17 CDT",
     "status": "FINAL",
     "odds": "SF -9.5, O 50.5",
@@ -349,6 +327,28 @@
       "record": "10-4",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/8M1jfDpOUJZh6C9ruuP_wQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_MIN.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Mon, 12/21 CDT",
+    "status": "FINAL",
+    "odds": "NE +11.5, O 37",
+    "tv": "",
+    "awayTeam": {
+      "name": "Patriots",
+      "mascot": "",
+      "rank": "",
+      "record": "8-6",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/tuAcWc.LD5rRhLAu7Fpf5w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_NE.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Chiefs",
+      "mascot": "",
+      "rank": "",
+      "record": "9-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/5OD39iCD9jglu7jAm5bGRg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_KC.png.cf.webp"
     }
   }
 ]
