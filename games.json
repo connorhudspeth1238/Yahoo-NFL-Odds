@@ -2,7 +2,7 @@
   {
     "datetime": "Thu, 12/24, 7:15 PM CDT",
     "status": "UPCOMING",
-    "odds": "HOU -7, O/U 36.5",
+    "odds": "HOU -7, O/U 35.5",
     "tv": "",
     "awayTeam": {
       "name": "Texans",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sat, 12/26, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIN -6.5, O/U 42.5",
+    "odds": "MIN -7, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Commanders",
@@ -134,7 +134,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "TB -3, O/U 42.5",
+    "odds": "TB -3.0, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Buccaneers",
@@ -244,7 +244,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BAL -3, O/U 40.5",
+    "odds": "BAL -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Browns",
@@ -288,7 +288,7 @@
   {
     "datetime": "Sun, 12/27, 3:25 PM CDT",
     "status": "UPCOMING",
-    "odds": "SF -3.5, O/U 47.5",
+    "odds": "SF -3.0, O/U 47.5",
     "tv": "",
     "awayTeam": {
       "name": "49ers",
