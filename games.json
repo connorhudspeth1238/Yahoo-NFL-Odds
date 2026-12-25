@@ -1,30 +1,8 @@
 [
   {
-    "datetime": "Thu, 12/24, 7:15 PM CDT",
-    "status": "UPCOMING",
-    "odds": "HOU -6.5, O/U 35.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Texans",
-      "mascot": "",
-      "rank": "",
-      "record": "5-9",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/Od26XTxaiJZNV.gICWhyCA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_HOU.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Eagles",
-      "mascot": "",
-      "rank": "",
-      "record": "4-10",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/oEdFw3MpYaEzR3jrtXt5Pg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_PHI.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Fri, 12/25, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CHI -3.5, O/U 48.5",
+    "odds": "CHI -3.5, O/U 48",
     "tv": "",
     "awayTeam": {
       "name": "Packers",
@@ -349,6 +327,28 @@
       "record": "11-3",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/5m3Lc5ZKwGsx.fXZ3hHJdQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_DET.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Thu, 12/24 CDT",
+    "status": "FINAL",
+    "odds": "PHI +6.5, U 35.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Texans",
+      "mascot": "",
+      "rank": "",
+      "record": "6-9",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/Od26XTxaiJZNV.gICWhyCA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_HOU.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Eagles",
+      "mascot": "",
+      "rank": "",
+      "record": "4-11",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/oEdFw3MpYaEzR3jrtXt5Pg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_PHI.png.cf.webp"
     }
   }
 ]
