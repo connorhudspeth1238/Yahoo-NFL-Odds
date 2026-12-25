@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Fri, 12/25, 12:00 PM CDT",
+    "datetime": "Fri, 12/25 CDT",
     "status": "UPCOMING",
-    "odds": "CHI -3.5, O/U 48",
+    "odds": "Netflix",
     "tv": "",
     "awayTeam": {
       "name": "Packers",
       "mascot": "",
       "rank": "",
-      "record": "8-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/U3VlBXY9ijlbZ8KWLKHMzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_GB.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Bears",
       "mascot": "",
       "rank": "",
-      "record": "11-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/.P3g76UgZZugvDUliOkNUw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230905/500px/bears_new.png.cf.webp"
     }
@@ -24,7 +24,7 @@
   {
     "datetime": "Fri, 12/25, 3:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "BUF -3.5, O/U 52.5",
+    "odds": "BUF -3, O/U 53",
     "tv": "",
     "awayTeam": {
       "name": "Bills",
@@ -46,7 +46,7 @@
   {
     "datetime": "Fri, 12/25, 7:15 PM CDT",
     "status": "UPCOMING",
-    "odds": "SEA -3.5, O/U 39",
+    "odds": "SEA -3.5, O/U 38.5",
     "tv": "",
     "awayTeam": {
       "name": "Rams",
@@ -68,7 +68,7 @@
   {
     "datetime": "Sat, 12/26, 3:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "CIN -7.5, O/U 53.5",
+    "odds": "CIN -8, O/U 53.5",
     "tv": "",
     "awayTeam": {
       "name": "Bengals",
@@ -90,7 +90,7 @@
   {
     "datetime": "Sat, 12/26, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIN -7, O/U 42.5",
+    "odds": "MIN -7.0, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Commanders",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "TB -3, O/U 42.5",
+    "odds": "TB -3.0, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Buccaneers",
@@ -222,7 +222,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BAL -3.0, O/U 41.5",
+    "odds": "BAL -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Browns",
@@ -266,7 +266,7 @@
   {
     "datetime": "Sun, 12/27, 3:25 PM CDT",
     "status": "UPCOMING",
-    "odds": "SF -3.0, O/U 47.5",
+    "odds": "SF -3, O/U 47.5",
     "tv": "",
     "awayTeam": {
       "name": "49ers",
@@ -288,7 +288,7 @@
   {
     "datetime": "Sun, 12/27, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "JAX -3.5, O/U 54.5",
+    "odds": "JAX -3.5, O/U 55",
     "tv": "",
     "awayTeam": {
       "name": "Jaguars",
