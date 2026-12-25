@@ -1,36 +1,14 @@
 [
   {
     "datetime": "Fri, 12/25 CDT",
-    "status": "UPCOMING",
+    "status": "LIVE",
     "odds": "Netflix",
-    "tv": "",
-    "awayTeam": {
-      "name": "Packers",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/U3VlBXY9ijlbZ8KWLKHMzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_GB.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Bears",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/.P3g76UgZZugvDUliOkNUw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230905/500px/bears_new.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Fri, 12/25, 3:30 PM CDT",
-    "status": "UPCOMING",
-    "odds": "BUF -3, O/U 53",
     "tv": "",
     "awayTeam": {
       "name": "Bills",
       "mascot": "",
       "rank": "",
-      "record": "12-2",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/3ARwJ.lDG9BpEALt3jc4yg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_BUF.png.cf.webp"
     },
@@ -38,7 +16,7 @@
       "name": "Broncos",
       "mascot": "",
       "rank": "",
-      "record": "11-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/rOwSYRtSKvInIP2LJMcIWA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_DEN.png.cf.webp"
     }
@@ -66,6 +44,28 @@
     }
   },
   {
+    "datetime": "Fri, 12/25 CDT",
+    "status": "FINAL",
+    "odds": "GB +3.5, U 47.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Packers",
+      "mascot": "",
+      "rank": "",
+      "record": "8-7",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/U3VlBXY9ijlbZ8KWLKHMzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_GB.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Bears",
+      "mascot": "",
+      "rank": "",
+      "record": "12-3",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/.P3g76UgZZugvDUliOkNUw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230905/500px/bears_new.png.cf.webp"
+    }
+  },
+  {
     "datetime": "Sat, 12/26, 3:30 PM CDT",
     "status": "UPCOMING",
     "odds": "CIN -8, O/U 53.5",
@@ -90,7 +90,7 @@
   {
     "datetime": "Sat, 12/26, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIN -7.0, O/U 42.5",
+    "odds": "MIN -7, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Commanders",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "TB -3.0, O/U 42.5",
+    "odds": "TB -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Buccaneers",
@@ -222,7 +222,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BAL -3, O/U 41.5",
+    "odds": "BAL -3.0, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Browns",
