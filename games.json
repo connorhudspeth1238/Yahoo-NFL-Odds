@@ -2,7 +2,7 @@
   {
     "datetime": "Sat, 12/26, 3:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "CIN -8.5, O/U 53.5",
+    "odds": "CIN -9.5, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "Bengals",
@@ -24,7 +24,7 @@
   {
     "datetime": "Sat, 12/26, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIN -7, O/U 42.5",
+    "odds": "MIN -7.0, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Commanders",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "LIVE",
-    "odds": "NYJ -2.5, O/U 41",
+    "odds": "NYJ -2.5, O/U 40.5",
     "tv": "",
     "awayTeam": {
       "name": "Patriots",
@@ -134,7 +134,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CAR -3.0, O/U 42.5",
+    "odds": "CAR -3, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Panthers",
