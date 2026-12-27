@@ -2,7 +2,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "TB -3.5, O/U 41",
+    "odds": "TB -3.5, O/U 40.5",
     "tv": "",
     "awayTeam": {
       "name": "Buccaneers",
@@ -24,7 +24,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LAC -4.5, O/U 41.5",
+    "odds": "LAC -4.5, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Chargers",
@@ -46,7 +46,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "NO -7.0, O/U 44.5",
+    "odds": "NO -7.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Cardinals",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BAL -3, O/U 41.5",
+    "odds": "BAL -3.0, O/U 42",
     "tv": "",
     "awayTeam": {
       "name": "Browns",
@@ -178,7 +178,7 @@
   {
     "datetime": "Sun, 12/27, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "JAX -3.5, O/U 54.5",
+    "odds": "JAX -3.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "Jaguars",
@@ -200,7 +200,7 @@
   {
     "datetime": "Mon, 12/28, 7:15 PM CDT",
     "status": "UPCOMING",
-    "odds": "DET -6, O/U 50",
+    "odds": "DET -6, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "Giants",
