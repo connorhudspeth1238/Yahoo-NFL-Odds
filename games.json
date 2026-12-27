@@ -1,49 +1,5 @@
 [
   {
-    "datetime": "Sat, 12/26 CDT",
-    "status": "LIVE",
-    "odds": "NFL Network",
-    "tv": "",
-    "awayTeam": {
-      "name": "Commanders",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/MToqqPCARnkDGbb8iVMESg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20220202/500x500/washington.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Vikings",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/8M1jfDpOUJZh6C9ruuP_wQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_MIN.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sat, 12/26 CDT",
-    "status": "FINAL",
-    "odds": "CIN -9.5, O 53.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Bengals",
-      "mascot": "",
-      "rank": "",
-      "record": "10-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/jzuzlBzi9p.roWSj9nB.Zg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_CIN.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Colts",
-      "mascot": "",
-      "rank": "",
-      "record": "4-11",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/D_3qIw3gbHsA0JP.LfUNwA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20250916/500px/ind_blue.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
     "odds": "TB -3.5, O/U 41",
@@ -90,7 +46,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "NO -6.5, O/U 44.5",
+    "odds": "NO -7.0, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Cardinals",
@@ -134,7 +90,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "CAR -2.5, O/U 42.5",
+    "odds": "CAR -3.0, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Panthers",
@@ -156,7 +112,7 @@
   {
     "datetime": "Sun, 12/27, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BAL -3.0, O/U 41.5",
+    "odds": "BAL -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Browns",
@@ -178,7 +134,7 @@
   {
     "datetime": "Sun, 12/27, 3:05 PM CDT",
     "status": "UPCOMING",
-    "odds": "LV -3.0, O/U 51.5",
+    "odds": "LV -3, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Titans",
@@ -349,6 +305,50 @@
       "record": "10-5",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/uCMG77IX_SooHsWcFU3Ceg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_SEA.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sat, 12/26 CDT",
+    "status": "FINAL",
+    "odds": "CIN -9.5, O 53.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Bengals",
+      "mascot": "",
+      "rank": "",
+      "record": "10-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/jzuzlBzi9p.roWSj9nB.Zg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_CIN.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Colts",
+      "mascot": "",
+      "rank": "",
+      "record": "4-11",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/D_3qIw3gbHsA0JP.LfUNwA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20250916/500px/ind_blue.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sat, 12/26 CDT",
+    "status": "FINAL",
+    "odds": "WAS +7.5, U 41.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Commanders",
+      "mascot": "",
+      "rank": "",
+      "record": "7-7-1",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/MToqqPCARnkDGbb8iVMESg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20220202/500x500/washington.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Vikings",
+      "mascot": "",
+      "rank": "",
+      "record": "10-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/8M1jfDpOUJZh6C9ruuP_wQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_MIN.png.cf.webp"
     }
   }
 ]
