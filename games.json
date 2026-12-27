@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Sun, 12/27, 12:00 PM CDT",
+    "datetime": "Sun, 12/27 CDT",
     "status": "UPCOMING",
-    "odds": "TB -3.5, O/U 40.5",
+    "odds": "CBS",
     "tv": "",
     "awayTeam": {
       "name": "Buccaneers",
       "mascot": "",
       "rank": "",
-      "record": "5-9",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/3AhGrNvLeaQdjxdbTkruHg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/buccaneers.png.cf.webp"
     },
@@ -16,21 +16,21 @@
       "name": "Falcons",
       "mascot": "",
       "rank": "",
-      "record": "4-10",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/jC92x49ZEDRJ4_RvalyiKw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_ATL.png.cf.webp"
     }
   },
   {
-    "datetime": "Sun, 12/27, 12:00 PM CDT",
+    "datetime": "Sun, 12/27 CDT",
     "status": "UPCOMING",
-    "odds": "LAC -4.5, O/U 42.5",
+    "odds": "FOX",
     "tv": "",
     "awayTeam": {
       "name": "Chargers",
       "mascot": "",
       "rank": "",
-      "record": "2-12",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/JP83BPz0bBa81h1pSnRD2g--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20200508/500x500/chargers.png.cf.webp"
     },
@@ -38,21 +38,21 @@
       "name": "Dolphins",
       "mascot": "",
       "rank": "",
-      "record": "1-13",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/_VcXvj1tXQQzZ9VsAnTivQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_MIA.png.cf.webp"
     }
   },
   {
-    "datetime": "Sun, 12/27, 12:00 PM CDT",
+    "datetime": "Sun, 12/27 CDT",
     "status": "UPCOMING",
-    "odds": "NO -7.5, O/U 44.5",
+    "odds": "FOX",
     "tv": "",
     "awayTeam": {
       "name": "Cardinals",
       "mascot": "",
       "rank": "",
-      "record": "4-10",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/Z3OwLYkauWGVlXFReACMSg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20230503/500x500/ari.png.cf.webp"
     },
@@ -60,21 +60,21 @@
       "name": "Saints",
       "mascot": "",
       "rank": "",
-      "record": "4-10",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/gsJbYQm7ziD8SU6t3iOicA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/Saints_dbg_500.png.cf.webp"
     }
   },
   {
-    "datetime": "Sun, 12/27, 12:00 PM CDT",
+    "datetime": "Sun, 12/27 CDT",
     "status": "LIVE",
-    "odds": "NYJ -2.5, O/U 40.5",
+    "odds": "CBS",
     "tv": "",
     "awayTeam": {
       "name": "Patriots",
       "mascot": "",
       "rank": "",
-      "record": "8-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/tuAcWc.LD5rRhLAu7Fpf5w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_NE.png.cf.webp"
     },
@@ -82,21 +82,21 @@
       "name": "Jets",
       "mascot": "",
       "rank": "",
-      "record": "5-9",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/hJjQt9SFjIfq4PPXngpjXg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/jets2025_dbg.png.cf.webp"
     }
   },
   {
-    "datetime": "Sun, 12/27, 12:00 PM CDT",
+    "datetime": "Sun, 12/27 CDT",
     "status": "UPCOMING",
-    "odds": "CAR -3.0, O/U 42.5",
+    "odds": "FOX",
     "tv": "",
     "awayTeam": {
       "name": "Panthers",
       "mascot": "",
       "rank": "",
-      "record": "8-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/TSQWAt0RiCdyLwek5hQvCA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_CAR.png.cf.webp"
     },
@@ -104,21 +104,21 @@
       "name": "Steelers",
       "mascot": "",
       "rank": "",
-      "record": "8-5-1",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/ykFVQjCzWlwx9p3lv_afJw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_PIT.png.cf.webp"
     }
   },
   {
-    "datetime": "Sun, 12/27, 12:00 PM CDT",
+    "datetime": "Sun, 12/27 CDT",
     "status": "UPCOMING",
-    "odds": "BAL -3.0, O/U 42",
+    "odds": "CBS",
     "tv": "",
     "awayTeam": {
       "name": "Browns",
       "mascot": "",
       "rank": "",
-      "record": "8-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/l19PoMSFqBpp8VsrUvMaGw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/202509/500px/Browns2025.png.cf.webp"
     },
@@ -126,7 +126,7 @@
       "name": "Ravens",
       "mascot": "",
       "rank": "",
-      "record": "4-9-1",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/pZxGxXWy5xMMwOe.Md5EHg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/nfl/20190724/500x500/2019_BAL.png.cf.webp"
     }
@@ -134,7 +134,7 @@
   {
     "datetime": "Sun, 12/27, 3:05 PM CDT",
     "status": "UPCOMING",
-    "odds": "LV -3, O/U 51.5",
+    "odds": "LV -2.5, O/U 52",
     "tv": "",
     "awayTeam": {
       "name": "Titans",
@@ -178,7 +178,7 @@
   {
     "datetime": "Sun, 12/27, 7:20 PM CDT",
     "status": "UPCOMING",
-    "odds": "JAX -3.5, O/U 55.5",
+    "odds": "JAX -3.5, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "Jaguars",
