@@ -68,7 +68,7 @@
   {
     "datetime": "Sun, 1/3, 12:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "NO -2.5, O/U 45",
+    "odds": "NO -2.5, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Saints",
@@ -244,7 +244,7 @@
   {
     "datetime": "Sun, 1/3, 3:05 PM CDT",
     "status": "UPCOMING",
-    "odds": "LV -5.5, O/U 46.5",
+    "odds": "LV -6, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Raiders",
